@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== SEO ===== -->
+  <title>Live Wall – BloodLink</title>
+  <meta name="description" content="BloodLink live wall: see new donors, blood requests and donor cards appear in real time at our stand.">
+  <meta name="keywords" content="BloodLink live, blood donation demo, live donor counter">
+  <meta name="author" content="BloodLink Team">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph (how the link looks when shared on Facebook / WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BloodLink Sierra Leone">
+  <meta property="og:title" content="Live Wall – BloodLink">
+  <meta property="og:description" content="BloodLink live wall: see new donors, blood requests and donor cards appear in real time at our stand.">
+  <meta property="og:locale" content="en_GB">
+
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Live Wall – BloodLink">
+  <meta name="twitter:description" content="BloodLink live wall: see new donors, blood requests and donor cards appear in real time at our stand.">
+
+  <meta name="theme-color" content="#E8264A">
+  <script>try { if (localStorage.getItem("bloodlink-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23E8264A'/%3E%3Cpath d='M16 5s-8 9-8 14a8 8 0 0 0 16 0c0-5-8-14-8-14z' fill='%23fff'/%3E%3C/svg%3E">
+
+  <!-- Fonts & styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="live.css">
+</head>
+<body class="live">
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <main id="main" class="wall">
+
+    <!-- TOP BAR -->
+    <header class="wall__top">
+      <div class="wall__brand">
+        <a href="index.html" class="back-btn" data-back><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg><span>Back</span></a>
+        <a href="index.html" class="logo wall__logo" aria-label="BloodLink home"><span class="logo__icon"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1S2 12 2 18a10 10 0 0 0 20 0C22 12 12 1 12 1z"/></svg></span><span><span class="text-red">Blood</span>Link</span></a>
+        <span class="live-badge"><span class="live-badge__dot"></span>LIVE</span>
+      </div>
+      <h1 class="wall__title">Every drop counts – <span>live at our stand</span></h1>
+      <div class="wall__tools">
+        <time class="wall__clock" id="clock">--:--</time>
+        <button type="button" class="wall__btn" id="fullBtn" aria-label="Full screen" title="Full screen (F)"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      </div>
+    </header>
+
+    <!-- COUNTERS -->
+    <section class="wall__stats" aria-label="Live totals">
+        <div class="stat-tile stat-tile--donors">
+          <span class="stat-tile__num" id="n-donors">0</span>
+          <span class="stat-tile__label">New donors</span>
+          <span class="stat-tile__sub">registered at the stand</span>
+        </div>
+        <div class="stat-tile stat-tile--lives">
+          <span class="stat-tile__num" id="n-lives">0</span>
+          <span class="stat-tile__label">Lives that could be saved</span>
+          <span class="stat-tile__sub">up to 3 per donor</span>
+        </div>
+        <div class="stat-tile stat-tile--requests">
+          <span class="stat-tile__num" id="n-requests">0</span>
+          <span class="stat-tile__label">Blood requests</span>
+          <span class="stat-tile__sub">sent to the team</span>
+        </div>
+        <div class="stat-tile stat-tile--cards">
+          <span class="stat-tile__num" id="n-cards">0</span>
+          <span class="stat-tile__label">Donor cards</span>
+          <span class="stat-tile__sub">made and shared</span>
+        </div>
+    </section>
+
+    <div class="wall__grid">
+      <!-- ACTIVITY FEED -->
+      <section class="panel panel--feed" aria-labelledby="feedTitle">
+        <h2 class="panel__title" id="feedTitle">What's happening</h2>
+        <ol class="feed" id="feed" aria-live="polite"></ol>
+        <div class="feed-empty" id="feedEmpty">
+          <span class="feed-empty__drop"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1S2 12 2 18a10 10 0 0 0 20 0C22 12 12 1 12 1z"/></svg></span>
+          <p><strong>Waiting for the first donor…</strong><br>Register on BloodLink here at the stand and watch your name appear.</p>
+        </div>
+      </section>
+
+      <!-- BLOOD GROUPS -->
+      <section class="panel panel--bars" aria-labelledby="barsTitle">
+        <h2 class="panel__title" id="barsTitle">Blood groups of new donors</h2>
+        <div class="bars" id="bars"><div class="bars__col" data-group="A+"><span class="bars__num">0</span><div class="bars__track"><div class="bars__fill"></div></div><span class="bars__label">A+</span></div><div class="bars__col" data-group="A-"><span class="bars__num">0</span><div class="bars__track"><div class="bars__fill"></div></div><span class="bars__label">A−</span></div><div class="bars__col" data-group="B+"><span class="bars__num">0</span><div class="bars__track"><div class="bars__fill"></div></div><span class="bars__label">B+</span></div><div class="bars__col" data-group="B-"><span class="bars__num">0</span><div class="bars__track"><div class="bars__fill"></div></div><span class="bars__label">B−</span></div><div class="bars__col" data-group="AB+"><span class="bars__num">0</span><div class="bars__track"><div class="bars__fill"></div></div><span class="bars__label">AB+</span></div><div class="bars__col" data-group="AB-"><span class="bars__num">0</span><div class="bars__track"><div class="bars__fill"></div></div><span class="bars__label">AB−</span></div><div class="bars__col" data-group="O+"><span class="bars__num">0</span><div class="bars__track"><div class="bars__fill"></div></div><span class="bars__label">O+</span></div><div class="bars__col" data-group="O-"><span class="bars__num">0</span><div class="bars__track"><div class="bars__fill"></div></div><span class="bars__label">O−</span></div></div>
+        <p class="panel__note">O− can give to everyone. AB+ can receive from everyone.</p>
+      </section>
+
+      <!-- QR -->
+      <section class="panel panel--qr" aria-labelledby="qrTitle">
+        <h2 class="panel__title" id="qrTitle">Join on your phone</h2>
+        <div class="qr" id="qrBox"></div>
+        <p class="qr__text">Scan to open <strong>BloodLink</strong></p>
+        <p class="panel__note" id="qrUrl"></p>
+      </section>
+    </div>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-label="Urgent requests and facts">
+      <span class="ticker__label" id="tickerLabel">DID YOU KNOW</span>
+      <div class="ticker__track"><div class="ticker__move" id="ticker"></div></div>
+    </div>
+
+    <p class="wall__foot">Live from this BloodLink device · only first names are shown ·
+      <button type="button" class="link-btn" id="resetBtn">Reset the wall</button></p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="qr.js"></script>
+  <script src="live.js"></script>
+</body>
+</html>
