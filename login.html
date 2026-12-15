@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== SEO ===== -->
+  <title>Log In – BloodLink</title>
+  <meta name="description" content="Log in to your BloodLink account to book donations and request blood faster.">
+  <meta name="keywords" content="BloodLink login, log in, blood donor account">
+  <meta name="author" content="BloodLink Team">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph (how the link looks when shared on Facebook / WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BloodLink Sierra Leone">
+  <meta property="og:title" content="Log In – BloodLink">
+  <meta property="og:description" content="Log in to your BloodLink account to book donations and request blood faster.">
+  <meta property="og:locale" content="en_GB">
+
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Log In – BloodLink">
+  <meta name="twitter:description" content="Log in to your BloodLink account to book donations and request blood faster.">
+
+  <meta name="theme-color" content="#E8264A">
+  <script>try { if (localStorage.getItem("bloodlink-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23E8264A'/%3E%3Cpath d='M16 5s-8 9-8 14a8 8 0 0 0 16 0c0-5-8-14-8-14z' fill='%23fff'/%3E%3C/svg%3E">
+
+  <!-- Fonts & styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- TOP BAR: contact details + social media -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__contact">
+        <a href="tel:+23234821518" class="topbar__item"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><span class="topbar__label">24/7 Emergency: </span>+232 34821518</span></a>
+        <a href="mailto:bloodlinks247@gmail.com" class="topbar__item topbar__email"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>bloodlinks247@gmail.com</a>
+      </div>
+      <div class="socials"><a class="social" href="https://www.facebook.com/YOUR-PAGE" target="_blank" rel="noopener" aria-label="BloodLink on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V7c0-.8.5-1 1-1h2.5V2H14c-3.3 0-4 2.4-4 4v2.5H7.5v4H10V22h4v-9.5h3l.5-4z"/></svg></a><a class="social" href="https://www.instagram.com/YOUR-PAGE" target="_blank" rel="noopener" aria-label="BloodLink on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a><a class="social" href="https://www.tiktok.com/@YOUR-PAGE" target="_blank" rel="noopener" aria-label="BloodLink on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 2c.4 2.6 2 4.2 4.5 4.4v3.5c-1.6 0-3.1-.5-4.4-1.3v6.6A6.8 6.8 0 1 1 9.8 8.5v3.6a3.2 3.2 0 1 0 3.2 3.2V2z"/></svg></a><a class="social" href="https://wa.me/23234821518" target="_blank" rel="noopener" aria-label="BloodLink on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.4-1.3l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z"/></svg></a></div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="BloodLink home">
+        <span class="logo__icon"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1S2 12 2 18a10 10 0 0 0 20 0C22 12 12 1 12 1z"/></svg></span>
+        <span><span class="text-red">Blood</span>Link</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="find-donors.html" class="nav__link">Find Donors</a></li>
+          <li><a href="become-a-donor.html" class="nav__link">Become a Donor</a></li>
+          <li><a href="centers.html" class="nav__link">Centres</a></li>
+          <li><a href="request-blood.html" class="nav__link">Request Blood</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="login.html" class="nav__account" id="navAccount" aria-label="Log in or sign up">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+            <span class="nav__account-text">Log in</span>
+          </a>
+          <a href="donation.html" class="btn btn--primary btn--pulse">Donate now</a>
+        </div>
+      </nav>
+      <div class="header__tools">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Dark mode">
+         <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+         <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+       </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="auth-wrap">
+    <div class="container">
+      <div class="auth">
+        <aside class="auth__side" style="--banner-img: url('images/hero-hands.jpg')">
+          <a href="index.html" class="logo auth__logo" aria-label="BloodLink home"><span class="logo__icon"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1S2 12 2 18a10 10 0 0 0 20 0C22 12 12 1 12 1z"/></svg></span><span><span class="text-red">Blood</span>Link</span></a>
+          <h2>Welcome back</h2>
+          <p>Log in to book donations and request blood faster.</p>
+          <ul class="auth__points"><li>Your details filled in for you</li><li>Book a donation in seconds</li><li>Every unit can save up to 3 lives</li></ul>
+          <p class="auth__fact"><strong>15%</strong> of the blood Sierra Leone needs is available on a normal day. <a href="guide.html?topic=why-blood">Read the facts →</a></p>
+        </aside>
+        <section class="auth__main">
+
+          <!-- LOG IN FORM -->
+          <div id="loginBox">
+            <a href="index.html" class="back-btn back-btn--light" data-back><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg><span>Back</span></a>
+            <h1>Log in</h1>
+            <p class="auth__sub">New to BloodLink? <a href="signup.html">Create a free account</a></p>
+            <form id="loginForm" novalidate>
+              <div class="form-grid">
+                <div class="field field--full">
+                  <label class="label" for="liEmail">Email <span class="req">*</span></label>
+                  <input class="input" id="liEmail" type="email" placeholder="name@example.com" autocomplete="email" required data-validate="email">
+                  <span class="error-msg"></span>
+                </div>
+              <div class="field field--full">
+                <label class="label" for="liPassword">Password <span class="req">*</span></label>
+                <div class="pw">
+                  <input class="input" id="liPassword" type="password" placeholder="Your password" autocomplete="current-password" required >
+                  <button type="button" class="pw__toggle" data-toggle="liPassword" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                </div>
+                <span class="error-msg"></span>
+              </div>
+                <div class="field--full row-between">
+                  <label class="check"><input type="checkbox" id="liRemember" checked> <span>Keep me logged in</span></label>
+                  <button type="button" class="link" id="forgotBtn">Forgot password?</button>
+                </div>
+              </div>
+              <p class="lock-msg" id="lockMsg" hidden></p>
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary btn--lg" id="liSubmit">Log in</button>
+              </div>
+            </form>
+            <p class="auth__switch">Just need blood now? <a href="request-blood.html">Request blood</a> – no account needed.</p>
+          </div>
+
+          <!-- FORGOT PASSWORD (sent to Formspree so the team can help) -->
+          <div id="forgotBox" hidden>
+            <h1>Reset your password</h1>
+            <p class="auth__sub">Enter your email and phone. The BloodLink team will contact you to reset your account.</p>
+            <form id="forgotForm" action="https://formspree.io/f/mdegvvbw" method="POST" novalidate>
+              <input type="hidden" name="_subject" value="Password reset request – BloodLink">
+              <input type="text" name="_gotcha" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="form-grid">
+                <div class="field field--full">
+                  <label class="label" for="fgEmail">Email <span class="req">*</span></label>
+                  <input class="input" id="fgEmail" name="email" type="email" placeholder="name@example.com" required data-validate="email">
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field field--full">
+                  <label class="label" for="fgPhone">Phone <span class="req">*</span></label>
+                  <input class="input" id="fgPhone" name="phone" type="tel" placeholder="076 123 456" required data-validate="phone">
+                  <span class="error-msg"></span>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn btn--outline btn--lg" id="backToLogin">Back</button>
+                <button type="submit" class="btn btn--primary btn--lg" id="fgSubmit">Send request</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- MY ACCOUNT (shown when logged in) -->
+          <div class="account" id="accountBox" hidden>
+            <div class="account__photo">
+              <div class="account__avatar" id="acAvatar"><span id="acInitials"></span><img id="acPhoto" alt="Your profile photo" hidden></div>
+              <label class="account__cam" for="acPhotoInput" title="Change photo"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg><span class="sr-only">Change profile photo</span></label>
+              <input type="file" id="acPhotoInput" accept="image/*" class="sr-only">
+            </div>
+            <h1 id="acName"></h1>
+            <p class="auth__sub" id="acEmail"></p>
+            <div class="account__photo-actions">
+              <label for="acPhotoInput" class="link">Upload a photo</label>
+              <button type="button" class="link" id="acPhotoRemove" hidden>Remove photo</button>
+            </div>
+            <dl class="summary" id="acSummary"></dl>
+
+            <!-- Edit profile -->
+            <form id="profileForm" class="profile-form" novalidate>
+              <h2>My details</h2>
+              <div class="form-grid">
+                <div class="field field--full">
+                  <label class="label" for="pfName">Full name <span class="req">*</span></label>
+                  <input class="input" id="pfName" type="text" autocomplete="name" required data-validate="name">
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field">
+                  <label class="label" for="pfPhone">Phone <span class="req">*</span></label>
+                  <input class="input" id="pfPhone" type="tel" autocomplete="tel" required data-validate="phone">
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field">
+                  <label class="label" for="pfGroup">Blood group</label>
+                  <select class="input" id="pfGroup">
+                    <option value="">I don't know yet</option><option value="A+">A+</option><option value="A-">A−</option><option value="B+">B+</option><option value="B-">B−</option><option value="AB+">AB+</option><option value="AB-">AB−</option><option value="O+">O+</option><option value="O-">O−</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="label" for="pfArea">Area</label>
+                  <select class="input" id="pfArea">
+                    <option value="">Select your area</option><option>Aberdeen</option><option>Brookfields</option><option>Calaba Town</option><option>Central Freetown</option><option>Congo Cross</option><option>Goderich</option><option>Hill Station</option><option>Kissy</option><option>Lumley</option><option>Murray Town</option><option>Tengbeh Town</option><option>Waterloo</option><option>Model New Road</option><option>Black Hall Road</option><option>New England Ville</option><option>Wellington</option><option>Wilberforce</option><option>Other</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="label" for="pfGender">Gender</label>
+                  <select class="input" id="pfGender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option></select>
+                </div>
+                <div class="field">
+                  <label class="label" for="pfDob">Date of birth</label>
+                  <input class="input" id="pfDob" type="date" data-validate="age">
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field">
+                  <label class="label" for="pfLast">Last donation</label>
+                  <input class="input" id="pfLast" type="date" data-validate="past">
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field field--full">
+                  <label class="label" for="pfAbout">About me</label>
+                  <textarea class="input" id="pfAbout" rows="3" maxlength="300" placeholder="e.g. I give blood because my sister needed it after childbirth."></textarea>
+                </div>
+                <label class="check field--full"><input type="checkbox" id="pfListed"> <span>Show me on the Find Donors page (name, photo, blood group and area only – never my phone or email)</span></label>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary" id="pfSave">Save changes</button>
+              </div>
+            </form>
+
+            <div class="account__actions">
+              <a href="donation.html" class="btn btn--primary">Book a donation</a>
+              <a href="donor-card.html" class="btn btn--outline">Make my donor card</a>
+              <a href="become-a-donor.html" class="btn btn--outline">Register as a donor</a>
+              <a href="request-blood.html" class="btn btn--outline">Request blood</a>
+              <button type="button" class="btn btn--dark" id="logoutBtn">Log out</button>
+            </div>
+            <button type="button" class="link link--danger" id="deleteBtn">Delete my account</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo logo--boxed" aria-label="BloodLink home">
+            <span class="logo__icon"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1S2 12 2 18a10 10 0 0 0 20 0C22 12 12 1 12 1z"/></svg></span>
+            <span><span class="text-red">Blood</span>Link</span>
+          </a>
+          <p>Connecting blood donors with patients and hospitals across Sierra Leone. Every donation can save up to three lives.</p>
+          <div class="socials socials--lg"><a class="social" href="https://www.facebook.com/YOUR-PAGE" target="_blank" rel="noopener" aria-label="BloodLink on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V7c0-.8.5-1 1-1h2.5V2H14c-3.3 0-4 2.4-4 4v2.5H7.5v4H10V22h4v-9.5h3l.5-4z"/></svg></a><a class="social" href="https://www.instagram.com/YOUR-PAGE" target="_blank" rel="noopener" aria-label="BloodLink on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a><a class="social" href="https://www.tiktok.com/@YOUR-PAGE" target="_blank" rel="noopener" aria-label="BloodLink on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 2c.4 2.6 2 4.2 4.5 4.4v3.5c-1.6 0-3.1-.5-4.4-1.3v6.6A6.8 6.8 0 1 1 9.8 8.5v3.6a3.2 3.2 0 1 0 3.2 3.2V2z"/></svg></a><a class="social" href="https://wa.me/23234821518" target="_blank" rel="noopener" aria-label="BloodLink on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.4-1.3l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z"/></svg></a></div>
+        </div>
+        <div>
+          <h3 class="footer__title">Quick links</h3>
+          <ul class="footer__links">
+            <li><a href="find-donors.html">Find donors</a></li>
+            <li><a href="become-a-donor.html">Become a donor</a></li>
+            <li><a href="centers.html">Donation centres</a></li>
+            <li><a href="request-blood.html">Request blood</a></li>
+            <li><a href="donation.html">Book a donation</a></li>
+            <li><a href="donor-card.html">Make your donor card</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Learn</h3>
+          <ul class="footer__links">
+            <li><a href="become-a-donor.html#who-can-donate">Who can donate?</a></li>
+            <li><a href="index.html#checker">Blood types explained</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">24/7 Emergency line</h3>
+          <a href="tel:+23234821518" class="footer__phone">+232 34821518</a>
+          <a href="mailto:bloodlinks247@gmail.com" class="footer__email"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>bloodlinks247@gmail.com</a>
+          <p>Call or WhatsApp us any time for urgent blood requests.</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span class="js-year">2026</span> BloodLink Sierra Leone. All rights reserved.</p>
+        <p><a href="live.html">Live wall</a> · <a href="privacy-policy.html">Privacy policy</a> · <a href="terms-of-services.html">Terms of use</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp chat button -->
+  <a href="https://wa.me/23234821518" class="wa-float" target="_blank" rel="noopener" aria-label="Chat with BloodLink on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.4-1.3l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z"/></svg><span class="wa-float__tip">Chat with us</span></a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="login.js"></script>
+</body>
+</html>
